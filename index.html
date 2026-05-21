@@ -52,34 +52,60 @@
   <!-- HERO -->
   <section id="hero">
     <div class="glow-blob"></div>
-    <div class="hero-inner">
-      <div class="hero-tag"><span></span> Open to Opportunities</div>
-      <h1 class="hero-name">Faris<br><em>Arinanta.</em></h1>
-      <p class="hero-subtitle">
-        Assistant Coordinator at <strong>RES Lab</strong> · IoT Learner · Computer Engineering Student<br>
-        at <strong>Universitas Brawijaya</strong>
-      </p>
-      <div class="hero-cta">
-        <a href="#work" class="btn btn-primary">
-          See My Work
-          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M5 12h14"></path>
-            <path d="M12 5l7 7-7 7"></path>
-          </svg>
-        </a>
-        <a href="#about" class="btn btn-outline">About Me</a>
+    <div class="hero-layout">
+      <div class="hero-inner">
+        <div class="hero-tag"><span></span> Open to Opportunities</div>
+        <h1 class="hero-name">Faris<br><em>Arinanta.</em></h1>
+        <p class="hero-subtitle">
+          Assistant Coordinator at <strong>RES Lab</strong> · IoT Learner · Computer Engineering Student<br>
+          at <strong>Universitas Brawijaya</strong>
+        </p>
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-primary">
+            See My Work
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#about" class="btn btn-outline">About Me</a>
+        </div>
+
+        <!-- Live Terminal Simulator -->
+        <div class="terminal-container">
+          <div class="terminal-header">
+            <div class="term-btn term-close"></div>
+            <div class="term-btn term-min"></div>
+            <div class="term-btn term-max"></div>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <!-- Lines injected via JS -->
+          </div>
+        </div>
       </div>
 
-      <!-- Live Terminal Simulator -->
-      <div class="terminal-container">
-        <div class="terminal-header">
-          <div class="term-btn term-close"></div>
-          <div class="term-btn term-min"></div>
-          <div class="term-btn term-max"></div>
-        </div>
-        <div class="terminal-body" id="terminal-body">
-          <!-- Lines injected via JS -->
+      <div class="hero-cert">
+        <div class="cert-card">
+          <div class="cert-card-shine"></div>
+          <div class="cert-card-header">
+            <span class="cert-badge-label">// Verified Credential</span>
+          </div>
+          <div class="cert-badge-wrapper">
+            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="bb253bba-e7ac-4613-837a-9d896fed0142" data-share-badge-host="https://www.credly.com"></div>
+          </div>
+          <div class="cert-card-body">
+            <h4 class="cert-name">Getting Started with Data</h4>
+            <p class="cert-provider">IBM SkillsBuild</p>
+            <a href="https://www.credly.com/badges/bb253bba-e7ac-4613-837a-9d896fed0142/public_url" target="_blank" class="cert-verify-btn">
+              Verify Credential
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -586,6 +612,7 @@
     <p>Computer Engineering, Universitas Brawijaya</p>
   </footer>
 
+  <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
   <script src="script.js"></script>
 
 </body>

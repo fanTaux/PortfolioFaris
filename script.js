@@ -89,3 +89,15 @@ if (hamburger && navLinks) {
     });
   });
 }
+
+// --- Interactive Shine Effect for Certificate Card ---
+const certCard = document.querySelector('.cert-card');
+if (certCard) {
+  certCard.addEventListener('mousemove', (e) => {
+    const rect = certCard.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+    certCard.style.setProperty('--mouse-x', `${x}px`);
+    certCard.style.setProperty('--mouse-y', `${y}px`);
+  });
+}
