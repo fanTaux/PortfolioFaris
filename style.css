@@ -325,31 +325,65 @@ h1.hero-name em {
   display: block;
 }
 
+.cert-badge-link {
+  display: block;
+  z-index: 2;
+  position: relative;
+  text-decoration: none;
+}
+
 .cert-badge-wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 270px;
-  width: 100%;
-  margin-bottom: 1.5rem;
+  height: 180px;
+  width: 180px;
+  margin: 1.5rem 0;
   position: relative;
   z-index: 1;
-  background: rgba(255, 255, 255, 0.01);
-  border-radius: 12px;
-  border: 1px dashed rgba(255, 255, 255, 0.05);
-  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 1.25rem;
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.02);
+  transition: all 0.4s ease;
 }
 
 /* Background glow behind the badge */
 .cert-badge-wrapper::after {
   content: '';
   position: absolute;
-  width: 140px;
-  height: 140px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(6, 182, 212, 0.2) 0%, transparent 70%);
   z-index: -1;
   pointer-events: none;
+  transition: all 0.4s ease;
+}
+
+.cert-badge-img {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), filter 0.4s ease;
+}
+
+/* Hover effects for the linked badge and wrapper */
+.cert-badge-link:hover .cert-badge-wrapper {
+  border-color: rgba(6, 182, 212, 0.25);
+  background: rgba(6, 182, 212, 0.04);
+  box-shadow: inset 0 0 25px rgba(6, 182, 212, 0.05);
+}
+
+.cert-badge-link:hover .cert-badge-wrapper::after {
+  background: radial-gradient(circle, rgba(6, 182, 212, 0.3) 0%, transparent 70%);
+  transform: scale(1.1);
+}
+
+.cert-badge-link:hover .cert-badge-img {
+  transform: scale(1.1) rotate(4deg);
+  filter: drop-shadow(0 4px 15px rgba(6, 182, 212, 0.3));
 }
 
 .cert-card-body {
@@ -369,40 +403,7 @@ h1.hero-name em {
   font-size: 0.85rem;
   color: var(--text-muted);
   font-weight: 500;
-  margin-bottom: 1.5rem;
-}
-
-.cert-verify-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background: rgba(6, 182, 212, 0.05);
-  border: 1px solid rgba(6, 182, 212, 0.2);
-  color: var(--accent-cyan);
-  font-size: 0.8rem;
-  font-weight: 600;
-  padding: 0.65rem 1.3rem;
-  border-radius: 10px;
-  text-decoration: none;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  width: 100%;
-  box-sizing: border-box;
-}
-
-.cert-verify-btn svg {
-  transition: transform 0.3s ease;
-}
-
-.cert-verify-btn:hover {
-  background: rgba(6, 182, 212, 0.15);
-  border-color: var(--accent-cyan);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(6, 182, 212, 0.2);
-}
-
-.cert-verify-btn:hover svg {
-  transform: translate(2px, -2px);
+  margin-bottom: 0.5rem;
 }
 
 /* Scroll Indicator */
