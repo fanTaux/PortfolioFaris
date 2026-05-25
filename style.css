@@ -406,6 +406,74 @@ h1.hero-name em {
   margin-bottom: 0.5rem;
 }
 
+/* Certificate Carousel */
+.cert-carousel {
+  position: relative;
+  width: 320px;
+  max-width: 100%;
+}
+
+.cert-carousel-track {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  width: 100%;
+  position: relative;
+}
+
+.cert-carousel-track .cert-card {
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1), transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275), visibility 0.5s;
+  transform: scale(0.95) translateY(10px);
+}
+
+.cert-carousel-track .cert-card.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: scale(1) translateY(0);
+}
+
+.cert-carousel-track .cert-card.active:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+.cert-carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  position: relative;
+  z-index: 5;
+}
+
+.cert-carousel-dots .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cert-carousel-dots .dot:hover {
+  background: rgba(6, 182, 212, 0.3);
+  border-color: rgba(6, 182, 212, 0.5);
+  transform: scale(1.2);
+}
+
+.cert-carousel-dots .dot.active {
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+  width: 24px;
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+}
+
 /* Scroll Indicator */
 .scroll-hint {
   position: absolute;
