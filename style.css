@@ -1375,3 +1375,22 @@ footer a:hover {
     min-width: 100%;
   }
 }
+
+/* ── INTERACTIVE 3D LANYARD ── */
+.hero-cert { flex-direction: column; align-items: center; gap: 1.5rem; min-width: 360px; }
+.lanyard-stage { position: relative; width: min(100%, 430px); height: 470px; overflow: visible; isolation: isolate; opacity: 0; animation: fadeUp .8s .45s forwards; }
+#lanyard-canvas { display:block; width:100%; height:100%; touch-action:none; cursor:grab; outline:none; }
+#lanyard-canvas:active { cursor:grabbing; }
+.lanyard-hint { position:absolute; bottom:4px; left:50%; transform:translateX(-50%); color:var(--text-muted); font-size:.62rem; font-weight:700; letter-spacing:.18em; white-space:nowrap; pointer-events:none; opacity:.75; }
+.lanyard-hint span { color:var(--accent-cyan); margin-left:.35rem; }
+.hero-cert .cert-shelf-container { width:330px; transform:scale(.88); transform-origin:top center; margin-top:-1.2rem; }
+@media (max-width:992px) {
+  .hero-cert { min-width:0; width:100%; align-items:center; }
+  .lanyard-stage { width:min(100%,390px); height:430px; }
+  .hero-cert .cert-shelf-container { margin-top:-1rem; }
+}
+@media (max-width:768px) {
+  .lanyard-stage { height:390px; max-width:350px; }
+  .hero-cert { gap:.5rem; }
+  .hero-cert .cert-shelf-container { transform:scale(.82); margin-bottom:-2rem; }
+}
