@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #053067;
+  --primary-alt: #ebf5f8;
+  --sekunder: #eefaff;
+  --sekunder-alt: #0e488b;
+  --accent: #ffcf33;
+  --accent-alt: #2b3858;
+}
+
+html {
+  scroll-behavior: smooth;
+  cursor: url('/assets/gauntlet-cursor.png') 2 2, auto;
+}
+
+body {
+  background-color: var(--primary);
+  color: var(--primary-alt);
+  overflow-x: hidden;
+  cursor: url('/assets/gauntlet-cursor.png') 2 2, auto;
+}
+
+a,
+button,
+[role='button'] {
+  cursor: url('/assets/gauntlet-cursor.png') 2 2, pointer;
+}
+
+@keyframes blink-cursor {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.terminal-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  background-color: var(--accent);
+  vertical-align: middle;
+  margin-left: 2px;
+  animation: blink-cursor 1s step-end infinite;
+}
+
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(235, 245, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(235, 245, 248, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-tech-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(5, 48, 103, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(5, 48, 103, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
